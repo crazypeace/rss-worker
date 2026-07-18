@@ -1,6 +1,9 @@
 # rss-worker
 Cloudflare Worker 运行 RSS feed for 喷嚏网「浮世汇」.
 
+# 面向Agent开发
+自然语言开发故事 https://zelikk.blogspot.com/2026/07/cloudflare-worker-rss.html
+
 # KV缓存
 worker 绑定环境变量 RSS_KV
 
